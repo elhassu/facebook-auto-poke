@@ -11,7 +11,7 @@ Run it directly in your browser console or save it as a bookmarklet to poke back
 1. Open the [Facebook Pokes page](https://facebook.com/pokes).
 2. Press **F12** (or `Ctrl+Shift+I` / `Cmd+Opt+I`) to open DevTools.
 3. Go to the **Console** tab.
-4. Paste the snippet below from the index.js file
+4. Paste the snippet from the index.js file
 
 Option 2: Bookmarklet
 
